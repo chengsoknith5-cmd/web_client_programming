@@ -1,0 +1,27 @@
+body{
+    background-color: blueviolet;
+    font-family: 'Times New Roman', Times, serif;
+    color: aliceblue;
+}
+
+
+.a:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(175, 156, 175);
+    width: 10px;
+    height: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ffffff;
+    border-radius: 30%;
+    box-shadow: inset;
+    border-style: double;
+    text-decoration: none;
+
+}
+img{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
